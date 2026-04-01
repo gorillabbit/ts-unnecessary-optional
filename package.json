@@ -1,0 +1,48 @@
+{
+  "name": "ts-unnecessary-optional",
+  "version": "0.1.0",
+  "description": "Detect unnecessary optional parameters and properties in TypeScript projects by analyzing actual usage across all call/creation sites.",
+  "type": "module",
+  "bin": {
+    "ts-unnecessary-optional": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "typescript",
+    "linter",
+    "optional",
+    "static-analysis",
+    "code-quality"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gorillabbit/ts-unnecessary-optional.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "typescript": ">=5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.8.2"
+  }
+}
